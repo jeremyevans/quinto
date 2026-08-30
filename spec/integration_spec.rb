@@ -14,6 +14,7 @@ ENV['RACK_ENV'] = 'test'
 ENV['QUINTO_TEST'] = '1'
 ENV['QUINTO_DATABASE_URL'] ||= "postgres:///quinto_test?user=quinto"
 ENV['QUINTO_SESSION_SECRET'] ||= SecureRandom.base64(48)
+ENV['QUINTO_HMAC_SECRET'] ||= SecureRandom.base64(48)
 
 require_relative '../lib/quinto/app'
 
