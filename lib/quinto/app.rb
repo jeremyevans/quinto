@@ -28,7 +28,7 @@ module Quinto
     plugin :param_matchers
     plugin :message_bus, :message_bus=>MESSAGE_BUS
     plugin :request_aref, :raise
-    plugin :disallow_file_uploads
+    plugin :disallow_multipart_parsing
     plugin :Integer_matcher_max
     plugin :typecast_params_sized_integers, :sizes=>[64], :default_size=>64
 
